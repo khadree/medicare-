@@ -10,6 +10,11 @@ The system is deployed across multiple Availability Zones (AZs) to ensure high a
 *   **Database:** Amazon Aurora PostgreSQL for ACID-compliant medical records and appointments.
 *   **Real-Time:** AWS AppSync (WebSockets) for emergency telemedicine signaling.
 *   **Integration:** AWS PrivateLink for secure, non-internet-facing connections to hospital HL7/FHIR systems.
+*   
+
+## **System Diagram / Architecture Diagram**
+
+See the implementation/ folder for detailed communication flows, interaction justifications and Overview. 
 
 ## 📂 Project Structure
 
